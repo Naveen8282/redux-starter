@@ -1,23 +1,19 @@
-import logo from './logo.svg';
+
 import './App.css';
 
+// import WelcomeMessage from './components/WelcomeMessage';
+// import IsGreen from './components/IsGreen';
+// import Q3 from './components/Q3';
+// import Test1 from './components/Test1';
+import Redux1 from './components/Redux1';
 function App() {
   return (
-    <div className="App">
-      <header className="App-header">
-        <img src={logo} className="App-logo" alt="logo" />
-        <p>
-          Edit <code>src/App.js</code> and save to reload.
-        </p>
-        <a
-          className="App-link"
-          href="https://reactjs.org"
-          target="_blank"
-          rel="noopener noreferrer"
-        >
-          Learn React
-        </a>
-      </header>
+    <div>
+      {/* <WelcomeMessage name={"Naveen"}/> */}
+      {/* <IsGreen></IsGreen> */}
+      {/* <Q3></Q3> */}
+      {/* <Test1></Test1> */}
+      <Redux1></Redux1>
     </div>
   );
 }
